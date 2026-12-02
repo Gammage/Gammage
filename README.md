@@ -12,10 +12,7 @@
 
 ## About Me
 
-I’m a UK-based data-focused professional building a career in data analytics.
-Currently building a portfolio of projects covering data cleaning, exploratory analysis, and dashboard-style reporting.
-
-Outside of all the data stuff, I love to work out and eat. I can eat ALOT.
+I like building useful things that make my life easier :)
 
 
 ## Projects

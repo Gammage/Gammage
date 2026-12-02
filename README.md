@@ -35,6 +35,6 @@ I like building useful things that make my life easier :)
 
 ## Links / Contact
 
-[![Website](https://img.shields.io/badge/Website-gammagelabs.com-2E7D32?style=for-the-badge&logo=google-chrome&logoColor=white)](https://benjamingammage.com)
+[![Website](https://img.shields.io/badge/Website-benjamingammage.com-2E7D32?style=for-the-badge&logo=google-chrome&logoColor=white)](https://benjamingammage.com)
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://https://www.linkedin.com/in/benjamin-gammage-315299182/)
